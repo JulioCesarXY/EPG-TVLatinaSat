@@ -3,434 +3,448 @@
   <channel id="latinasat.br">
     <display-name>Latina Sat Brasil</display-name>
   </channel>
-  <programme start="20261122000000 -0300" stop="20261122023000 -0300" channel="latinasat.br">
+  <programme start="20261129000000 -0300" stop="20261129001500 -0300" channel="latinasat.br">
+    <title lang="pt">Festival de Filmes</title>
+    <desc lang="pt">Os campeões de bilheteria</desc>
+  </programme>
+  <programme start="20261129001500 -0300" stop="20261129010000 -0300" channel="latinasat.br">
     <title lang="pt">South Park</title>
     <desc lang="pt">Humor politicamente incorreto</desc>
   </programme>
-  <programme start="20261122023000 -0300" stop="20261122060000 -0300" channel="latinasat.br">
+  <programme start="20261129010000 -0300" stop="20261129030000 -0300" channel="latinasat.br">
+    <title lang="pt">Filmes da Madruga</title>
+    <desc lang="pt">Filmes na madrugada</desc>
+  </programme>
+  <programme start="20261129030000 -0300" stop="20261129040000 -0300" channel="latinasat.br">
+    <title lang="pt">Mr. Bean</title>
+  </programme>
+  <programme start="20261129040000 -0300" stop="20261129060000 -0300" channel="latinasat.br">
     <title lang="pt">Programação Latinasat FM</title>
     <desc lang="pt">O melhor da rádio na sua TV</desc>
   </programme>
-  <programme start="20261122060000 -0300" stop="20261122070000 -0300" channel="latinasat.br">
+  <programme start="20261129060000 -0300" stop="20261129070000 -0300" channel="latinasat.br">
     <title lang="pt">Budega do Maguila</title>
   </programme>
-  <programme start="20261122070000 -0300" stop="20261122080000 -0300" channel="latinasat.br">
+  <programme start="20261129070000 -0300" stop="20261129080000 -0300" channel="latinasat.br">
     <title lang="pt">Reapresentação</title>
     <desc lang="pt">Reprise de programas</desc>
   </programme>
-  <programme start="20261122080000 -0300" stop="20261122090000 -0300" channel="latinasat.br">
+  <programme start="20261129080000 -0300" stop="20261129090000 -0300" channel="latinasat.br">
     <title lang="pt">Santa Missa (Ao Vivo)</title>
   </programme>
-  <programme start="20261122090000 -0300" stop="20261122120000 -0300" channel="latinasat.br">
+  <programme start="20261129090000 -0300" stop="20261129120000 -0300" channel="latinasat.br">
     <title lang="pt">Latina Kids</title>
     <desc lang="pt">Desenhos clássicos</desc>
   </programme>
-  <programme start="20261122120000 -0300" stop="20261122120500 -0300" channel="latinasat.br">
+  <programme start="20261129120000 -0300" stop="20261129120500 -0300" channel="latinasat.br">
     <title lang="pt">Boletim Latina Brasil</title>
     <desc lang="pt">As principais notícias do dia</desc>
   </programme>
-  <programme start="20261122120500 -0300" stop="20261122152500 -0300" channel="latinasat.br">
+  <programme start="20261129120500 -0300" stop="20261129152500 -0300" channel="latinasat.br">
     <title lang="pt">Séries Premiadas</title>
     <desc lang="pt">Clube do Terror / Três é Demais / Chris / Chaves</desc>
   </programme>
-  <programme start="20261122152500 -0300" stop="20261122171500 -0300" channel="latinasat.br">
+  <programme start="20261129152500 -0300" stop="20261129171500 -0300" channel="latinasat.br">
     <title lang="pt">Cine Fun</title>
     <desc lang="pt">Filmes para a família</desc>
   </programme>
-  <programme start="20261122171500 -0300" stop="20261122180000 -0300" channel="latinasat.br">
+  <programme start="20261129171500 -0300" stop="20261129180000 -0300" channel="latinasat.br">
     <title lang="pt">Pica-Pau</title>
   </programme>
-  <programme start="20261122180000 -0300" stop="20261122200000 -0300" channel="latinasat.br">
+  <programme start="20261129180000 -0300" stop="20261129200000 -0300" channel="latinasat.br">
     <title lang="pt">Os Simpsons</title>
     <desc lang="pt">Maratona amarela</desc>
   </programme>
-  <programme start="20261122200000 -0300" stop="20261122210000 -0300" channel="latinasat.br">
+  <programme start="20261129200000 -0300" stop="20261129210000 -0300" channel="latinasat.br">
     <title lang="pt">Mundo Jonn</title>
   </programme>
-  <programme start="20261122210000 -0300" stop="20261122220000 -0300" channel="latinasat.br">
+  <programme start="20261129210000 -0300" stop="20261129220000 -0300" channel="latinasat.br">
     <title lang="pt">EgoTime</title>
   </programme>
-  <programme start="20261122220000 -0300" stop="20261123000000 -0300" channel="latinasat.br">
+  <programme start="20261129220000 -0300" stop="20261130000000 -0300" channel="latinasat.br">
     <title lang="pt">Festival de Filmes</title>
     <desc lang="pt">Os campeões de bilheteria</desc>
   </programme>
-  <programme start="20261123000000 -0300" stop="20261123000500 -0300" channel="latinasat.br">
+  <programme start="20261130000000 -0300" stop="20261130000500 -0300" channel="latinasat.br">
     <title lang="pt">Boletim Latina Brasil</title>
     <desc lang="pt">As principais notícias do dia</desc>
   </programme>
-  <programme start="20261123000500 -0300" stop="20261123010000 -0300" channel="latinasat.br">
+  <programme start="20261130000500 -0300" stop="20261130010000 -0300" channel="latinasat.br">
     <title lang="pt">South Park</title>
     <desc lang="pt">Humor politicamente incorreto</desc>
   </programme>
-  <programme start="20261123010000 -0300" stop="20261123020000 -0300" channel="latinasat.br">
+  <programme start="20261130010000 -0300" stop="20261130014000 -0300" channel="latinasat.br">
     <title lang="pt">O.C - Um Estranho No Paraíso</title>
   </programme>
-  <programme start="20261123020000 -0300" stop="20261123060000 -0300" channel="latinasat.br">
+  <programme start="20261130014000 -0300" stop="20261130023000 -0300" channel="latinasat.br">
+    <title lang="pt">Mr. Bean</title>
+  </programme>
+  <programme start="20261130023000 -0300" stop="20261130060000 -0300" channel="latinasat.br">
     <title lang="pt">Programação Latinasat FM</title>
     <desc lang="pt">O melhor da rádio na sua TV</desc>
   </programme>
-  <programme start="20261123060000 -0300" stop="20261123120000 -0300" channel="latinasat.br">
+  <programme start="20261130060000 -0300" stop="20261130120000 -0300" channel="latinasat.br">
     <title lang="pt">Latina Kids</title>
     <desc lang="pt">Desenhos clássicos</desc>
   </programme>
-  <programme start="20261123120000 -0300" stop="20261123120500 -0300" channel="latinasat.br">
+  <programme start="20261130120000 -0300" stop="20261130120500 -0300" channel="latinasat.br">
     <title lang="pt">Boletim Latina Brasil</title>
     <desc lang="pt">As principais notícias do dia</desc>
   </programme>
-  <programme start="20261123120500 -0300" stop="20261123152500 -0300" channel="latinasat.br">
+  <programme start="20261130120500 -0300" stop="20261130152500 -0300" channel="latinasat.br">
     <title lang="pt">Séries Premiadas</title>
     <desc lang="pt">Clube do Terror / Três é Demais / Chris / Chaves</desc>
   </programme>
-  <programme start="20261123152500 -0300" stop="20261123171500 -0300" channel="latinasat.br">
+  <programme start="20261130152500 -0300" stop="20261130171500 -0300" channel="latinasat.br">
     <title lang="pt">Cine Fun</title>
     <desc lang="pt">Filmes para a família</desc>
   </programme>
-  <programme start="20261123171500 -0300" stop="20261123180000 -0300" channel="latinasat.br">
+  <programme start="20261130171500 -0300" stop="20261130180000 -0300" channel="latinasat.br">
     <title lang="pt">Pica-Pau</title>
   </programme>
-  <programme start="20261123180000 -0300" stop="20261123180500 -0300" channel="latinasat.br">
+  <programme start="20261130180000 -0300" stop="20261130180500 -0300" channel="latinasat.br">
     <title lang="pt">Boletim Latina Brasil</title>
     <desc lang="pt">As principais notícias do dia</desc>
   </programme>
-  <programme start="20261123180500 -0300" stop="20261123190000 -0300" channel="latinasat.br">
+  <programme start="20261130180500 -0300" stop="20261130190000 -0300" channel="latinasat.br">
     <title lang="pt">Família Dinossauros</title>
     <desc lang="pt">2 episódios</desc>
   </programme>
-  <programme start="20261123190000 -0300" stop="20261123194500 -0300" channel="latinasat.br">
+  <programme start="20261130190000 -0300" stop="20261130194500 -0300" channel="latinasat.br">
     <title lang="pt">Novela: A Cor da Paixão</title>
   </programme>
-  <programme start="20261123194500 -0300" stop="20261123200000 -0300" channel="latinasat.br">
+  <programme start="20261130194500 -0300" stop="20261130200000 -0300" channel="latinasat.br">
     <title lang="pt">Latina no Ar</title>
     <desc lang="pt">Os vídeos mais curiosos do Instagram</desc>
   </programme>
-  <programme start="20261123200000 -0300" stop="20261123210000 -0300" channel="latinasat.br">
+  <programme start="20261130200000 -0300" stop="20261130210000 -0300" channel="latinasat.br">
     <title lang="pt">Especial</title>
   </programme>
-  <programme start="20261123210000 -0300" stop="20261123224500 -0300" channel="latinasat.br">
+  <programme start="20261130210000 -0300" stop="20261130224500 -0300" channel="latinasat.br">
     <title lang="pt">Festival de Filmes</title>
     <desc lang="pt">Os campeões de bilheteria</desc>
   </programme>
-  <programme start="20261123224500 -0300" stop="20261124000000 -0300" channel="latinasat.br">
+  <programme start="20261130224500 -0300" stop="20261201000000 -0300" channel="latinasat.br">
     <title lang="pt">Clube das Séries</title>
     <desc lang="pt">Os Simpsons/Dois Homens e Meio/2 Broke Girls</desc>
   </programme>
-  <programme start="20261124000000 -0300" stop="20261124000500 -0300" channel="latinasat.br">
+  <programme start="20261201000000 -0300" stop="20261201000500 -0300" channel="latinasat.br">
     <title lang="pt">Boletim Latina Brasil</title>
     <desc lang="pt">As principais notícias do dia</desc>
   </programme>
-  <programme start="20261124000500 -0300" stop="20261124010000 -0300" channel="latinasat.br">
+  <programme start="20261201000500 -0300" stop="20261201010000 -0300" channel="latinasat.br">
     <title lang="pt">South Park</title>
     <desc lang="pt">Humor politicamente incorreto</desc>
   </programme>
-  <programme start="20261124010000 -0300" stop="20261124014000 -0300" channel="latinasat.br">
+  <programme start="20261201010000 -0300" stop="20261201014000 -0300" channel="latinasat.br">
     <title lang="pt">O.C - Um Estranho No Paraíso</title>
   </programme>
-  <programme start="20261124014000 -0300" stop="20261124023000 -0300" channel="latinasat.br">
+  <programme start="20261201014000 -0300" stop="20261201023000 -0300" channel="latinasat.br">
     <title lang="pt">Mr. Bean</title>
   </programme>
-  <programme start="20261124023000 -0300" stop="20261124060000 -0300" channel="latinasat.br">
+  <programme start="20261201023000 -0300" stop="20261201060000 -0300" channel="latinasat.br">
     <title lang="pt">Programação Latinasat FM</title>
     <desc lang="pt">O melhor da rádio na sua TV</desc>
   </programme>
-  <programme start="20261124060000 -0300" stop="20261124120000 -0300" channel="latinasat.br">
+  <programme start="20261201060000 -0300" stop="20261201120000 -0300" channel="latinasat.br">
     <title lang="pt">Latina Kids</title>
     <desc lang="pt">Desenhos clássicos</desc>
   </programme>
-  <programme start="20261124120000 -0300" stop="20261124120500 -0300" channel="latinasat.br">
+  <programme start="20261201120000 -0300" stop="20261201120500 -0300" channel="latinasat.br">
     <title lang="pt">Boletim Latina Brasil</title>
     <desc lang="pt">As principais notícias do dia</desc>
   </programme>
-  <programme start="20261124120500 -0300" stop="20261124152500 -0300" channel="latinasat.br">
+  <programme start="20261201120500 -0300" stop="20261201152500 -0300" channel="latinasat.br">
     <title lang="pt">Séries Premiadas</title>
     <desc lang="pt">Clube do Terror / Três é Demais / Chris / Chaves</desc>
   </programme>
-  <programme start="20261124152500 -0300" stop="20261124171500 -0300" channel="latinasat.br">
+  <programme start="20261201152500 -0300" stop="20261201171500 -0300" channel="latinasat.br">
     <title lang="pt">Cine Fun</title>
     <desc lang="pt">Filmes para a família</desc>
   </programme>
-  <programme start="20261124171500 -0300" stop="20261124180000 -0300" channel="latinasat.br">
+  <programme start="20261201171500 -0300" stop="20261201180000 -0300" channel="latinasat.br">
     <title lang="pt">Pica-Pau</title>
   </programme>
-  <programme start="20261124180000 -0300" stop="20261124180500 -0300" channel="latinasat.br">
+  <programme start="20261201180000 -0300" stop="20261201180500 -0300" channel="latinasat.br">
     <title lang="pt">Boletim Latina Brasil</title>
     <desc lang="pt">As principais notícias do dia</desc>
   </programme>
-  <programme start="20261124180500 -0300" stop="20261124190000 -0300" channel="latinasat.br">
+  <programme start="20261201180500 -0300" stop="20261201190000 -0300" channel="latinasat.br">
     <title lang="pt">Família Dinossauros</title>
     <desc lang="pt">2 episódios</desc>
   </programme>
-  <programme start="20261124190000 -0300" stop="20261124194500 -0300" channel="latinasat.br">
+  <programme start="20261201190000 -0300" stop="20261201194500 -0300" channel="latinasat.br">
     <title lang="pt">Novela: A Cor da Paixão</title>
     <desc lang="pt">Cap. 53</desc>
   </programme>
-  <programme start="20261124194500 -0300" stop="20261124201500 -0300" channel="latinasat.br">
+  <programme start="20261201194500 -0300" stop="20261201201500 -0300" channel="latinasat.br">
     <title lang="pt">Latina no Ar</title>
     <desc lang="pt">Os vídeos mais curiosos do Instagram</desc>
   </programme>
-  <programme start="20261124201500 -0300" stop="20261124210000 -0300" channel="latinasat.br">
+  <programme start="20261201201500 -0300" stop="20261201210000 -0300" channel="latinasat.br">
     <title lang="pt">Show do Presley</title>
     <desc lang="pt">com William Presley</desc>
   </programme>
-  <programme start="20261124210000 -0300" stop="20261124224500 -0300" channel="latinasat.br">
+  <programme start="20261201210000 -0300" stop="20261201224500 -0300" channel="latinasat.br">
     <title lang="pt">Festival de Filmes</title>
     <desc lang="pt">Os campeões de bilheteria</desc>
   </programme>
-  <programme start="20261124224500 -0300" stop="20261125000000 -0300" channel="latinasat.br">
+  <programme start="20261201224500 -0300" stop="20261202000000 -0300" channel="latinasat.br">
     <title lang="pt">Clube das Séries</title>
     <desc lang="pt">Os Simpsons/Dois Homens e Meio/2 Broke Girls</desc>
   </programme>
-  <programme start="20261125000000 -0300" stop="20261125000500 -0300" channel="latinasat.br">
+  <programme start="20261202000000 -0300" stop="20261202000500 -0300" channel="latinasat.br">
     <title lang="pt">Boletim Latina Brasil</title>
     <desc lang="pt">As principais notícias do dia</desc>
   </programme>
-  <programme start="20261125000500 -0300" stop="20261125010000 -0300" channel="latinasat.br">
+  <programme start="20261202000500 -0300" stop="20261202010000 -0300" channel="latinasat.br">
     <title lang="pt">South Park</title>
     <desc lang="pt">Humor politicamente incorreto</desc>
   </programme>
-  <programme start="20261125010000 -0300" stop="20261125014000 -0300" channel="latinasat.br">
+  <programme start="20261202010000 -0300" stop="20261202014000 -0300" channel="latinasat.br">
     <title lang="pt">O.C - Um Estranho No Paraíso</title>
   </programme>
-  <programme start="20261125014000 -0300" stop="20261125023000 -0300" channel="latinasat.br">
+  <programme start="20261202014000 -0300" stop="20261202023000 -0300" channel="latinasat.br">
     <title lang="pt">Mr. Bean</title>
   </programme>
-  <programme start="20261125023000 -0300" stop="20261125060000 -0300" channel="latinasat.br">
+  <programme start="20261202023000 -0300" stop="20261202060000 -0300" channel="latinasat.br">
     <title lang="pt">Programação Latinasat FM</title>
     <desc lang="pt">O melhor da rádio na sua TV</desc>
   </programme>
-  <programme start="20261125060000 -0300" stop="20261125120000 -0300" channel="latinasat.br">
+  <programme start="20261202060000 -0300" stop="20261202120000 -0300" channel="latinasat.br">
     <title lang="pt">Latina Kids</title>
     <desc lang="pt">Desenhos clássicos</desc>
   </programme>
-  <programme start="20261125120000 -0300" stop="20261125120500 -0300" channel="latinasat.br">
+  <programme start="20261202120000 -0300" stop="20261202120500 -0300" channel="latinasat.br">
     <title lang="pt">Boletim Latina Brasil</title>
     <desc lang="pt">As principais notícias do dia</desc>
   </programme>
-  <programme start="20261125120500 -0300" stop="20261125152500 -0300" channel="latinasat.br">
+  <programme start="20261202120500 -0300" stop="20261202152500 -0300" channel="latinasat.br">
     <title lang="pt">Séries Premiadas</title>
     <desc lang="pt">Clube do Terror / Três é Demais / Chris / Chaves</desc>
   </programme>
-  <programme start="20261125152500 -0300" stop="20261125171500 -0300" channel="latinasat.br">
+  <programme start="20261202152500 -0300" stop="20261202171500 -0300" channel="latinasat.br">
     <title lang="pt">Cine Fun</title>
     <desc lang="pt">Filmes para a família</desc>
   </programme>
-  <programme start="20261125171500 -0300" stop="20261125180000 -0300" channel="latinasat.br">
+  <programme start="20261202171500 -0300" stop="20261202180000 -0300" channel="latinasat.br">
     <title lang="pt">Pica-Pau</title>
   </programme>
-  <programme start="20261125180000 -0300" stop="20261125180500 -0300" channel="latinasat.br">
+  <programme start="20261202180000 -0300" stop="20261202180500 -0300" channel="latinasat.br">
     <title lang="pt">Boletim Latina Brasil</title>
     <desc lang="pt">As principais notícias do dia</desc>
   </programme>
-  <programme start="20261125180500 -0300" stop="20261125190000 -0300" channel="latinasat.br">
+  <programme start="20261202180500 -0300" stop="20261202190000 -0300" channel="latinasat.br">
     <title lang="pt">Família Dinossauros</title>
     <desc lang="pt">2 episódios</desc>
   </programme>
-  <programme start="20261125190000 -0300" stop="20261125194500 -0300" channel="latinasat.br">
+  <programme start="20261202190000 -0300" stop="20261202194500 -0300" channel="latinasat.br">
     <title lang="pt">Novela: A Cor da Paixão</title>
     <desc lang="pt">Cap. 54</desc>
   </programme>
-  <programme start="20261125194500 -0300" stop="20261125200000 -0300" channel="latinasat.br">
+  <programme start="20261202194500 -0300" stop="20261202200000 -0300" channel="latinasat.br">
     <title lang="pt">Latina no Ar</title>
     <desc lang="pt">Os vídeos mais curiosos do Instagram</desc>
   </programme>
-  <programme start="20261125200000 -0300" stop="20261125210000 -0300" channel="latinasat.br">
+  <programme start="20261202200000 -0300" stop="20261202210000 -0300" channel="latinasat.br">
     <title lang="pt">Aperta o Play</title>
     <desc lang="pt">Os melhores clipes musicais</desc>
   </programme>
-  <programme start="20261125210000 -0300" stop="20261125224500 -0300" channel="latinasat.br">
+  <programme start="20261202210000 -0300" stop="20261202224500 -0300" channel="latinasat.br">
     <title lang="pt">Festival de Filmes</title>
     <desc lang="pt">Os campeões de bilheteria</desc>
   </programme>
-  <programme start="20261125224500 -0300" stop="20261126000000 -0300" channel="latinasat.br">
+  <programme start="20261202224500 -0300" stop="20261203000000 -0300" channel="latinasat.br">
     <title lang="pt">Clube das Séries</title>
     <desc lang="pt">Os Simpsons/Dois Homens e Meio/2 Broke Girls</desc>
   </programme>
-  <programme start="20261126000000 -0300" stop="20261126000500 -0300" channel="latinasat.br">
+  <programme start="20261203000000 -0300" stop="20261203000500 -0300" channel="latinasat.br">
     <title lang="pt">Boletim Latina Brasil</title>
     <desc lang="pt">As principais notícias do dia</desc>
   </programme>
-  <programme start="20261126000500 -0300" stop="20261126010000 -0300" channel="latinasat.br">
+  <programme start="20261203000500 -0300" stop="20261203010000 -0300" channel="latinasat.br">
     <title lang="pt">South Park</title>
     <desc lang="pt">Humor politicamente incorreto</desc>
   </programme>
-  <programme start="20261126010000 -0300" stop="20261126014000 -0300" channel="latinasat.br">
+  <programme start="20261203010000 -0300" stop="20261203014000 -0300" channel="latinasat.br">
     <title lang="pt">O.C - Um Estranho No Paraíso</title>
   </programme>
-  <programme start="20261126014000 -0300" stop="20261126023000 -0300" channel="latinasat.br">
+  <programme start="20261203014000 -0300" stop="20261203023000 -0300" channel="latinasat.br">
     <title lang="pt">Mr. Bean</title>
   </programme>
-  <programme start="20261126023000 -0300" stop="20261126060000 -0300" channel="latinasat.br">
+  <programme start="20261203023000 -0300" stop="20261203060000 -0300" channel="latinasat.br">
     <title lang="pt">Programação Latinasat FM</title>
     <desc lang="pt">O melhor da rádio na sua TV</desc>
   </programme>
-  <programme start="20261126060000 -0300" stop="20261126120000 -0300" channel="latinasat.br">
+  <programme start="20261203060000 -0300" stop="20261203120000 -0300" channel="latinasat.br">
     <title lang="pt">Latina Kids</title>
     <desc lang="pt">Desenhos clássicos</desc>
   </programme>
-  <programme start="20261126120000 -0300" stop="20261126120500 -0300" channel="latinasat.br">
+  <programme start="20261203120000 -0300" stop="20261203120500 -0300" channel="latinasat.br">
     <title lang="pt">Boletim Latina Brasil</title>
     <desc lang="pt">As principais notícias do dia</desc>
   </programme>
-  <programme start="20261126120500 -0300" stop="20261126152500 -0300" channel="latinasat.br">
+  <programme start="20261203120500 -0300" stop="20261203152500 -0300" channel="latinasat.br">
     <title lang="pt">Séries Premiadas</title>
     <desc lang="pt">Clube do Terror / Três é Demais / Chris / Chaves</desc>
   </programme>
-  <programme start="20261126152500 -0300" stop="20261126171500 -0300" channel="latinasat.br">
+  <programme start="20261203152500 -0300" stop="20261203171500 -0300" channel="latinasat.br">
     <title lang="pt">Cine Fun</title>
     <desc lang="pt">Filmes para a família</desc>
   </programme>
-  <programme start="20261126171500 -0300" stop="20261126180000 -0300" channel="latinasat.br">
+  <programme start="20261203171500 -0300" stop="20261203180000 -0300" channel="latinasat.br">
     <title lang="pt">Pica-Pau</title>
   </programme>
-  <programme start="20261126180000 -0300" stop="20261126180500 -0300" channel="latinasat.br">
+  <programme start="20261203180000 -0300" stop="20261203180500 -0300" channel="latinasat.br">
     <title lang="pt">Boletim Latina Brasil</title>
     <desc lang="pt">As principais notícias do dia</desc>
   </programme>
-  <programme start="20261126180500 -0300" stop="20261126190000 -0300" channel="latinasat.br">
+  <programme start="20261203180500 -0300" stop="20261203190000 -0300" channel="latinasat.br">
     <title lang="pt">Família Dinossauros</title>
     <desc lang="pt">2 episódios</desc>
   </programme>
-  <programme start="20261126190000 -0300" stop="20261126194500 -0300" channel="latinasat.br">
+  <programme start="20261203190000 -0300" stop="20261203194500 -0300" channel="latinasat.br">
     <title lang="pt">Novela: A Cor da Paixão</title>
     <desc lang="pt">Cap. 55</desc>
   </programme>
-  <programme start="20261126194500 -0300" stop="20261126201000 -0300" channel="latinasat.br">
+  <programme start="20261203194500 -0300" stop="20261203201000 -0300" channel="latinasat.br">
     <title lang="pt">Latina no Ar</title>
     <desc lang="pt">Os vídeos mais curiosos do Instagram</desc>
   </programme>
-  <programme start="20261126201000 -0300" stop="20261126203000 -0300" channel="latinasat.br">
+  <programme start="20261203201000 -0300" stop="20261203203000 -0300" channel="latinasat.br">
     <title lang="pt">Hora do Oba</title>
     <desc lang="pt">com Daniel Yahir</desc>
   </programme>
-  <programme start="20261126203000 -0300" stop="20261126210000 -0300" channel="latinasat.br">
+  <programme start="20261203203000 -0300" stop="20261203210000 -0300" channel="latinasat.br">
     <title lang="pt">Zuera</title>
     <desc lang="pt">Os vídeos mais engraçados da internet</desc>
   </programme>
-  <programme start="20261126210000 -0300" stop="20261126224500 -0300" channel="latinasat.br">
+  <programme start="20261203210000 -0300" stop="20261203224500 -0300" channel="latinasat.br">
     <title lang="pt">Festival de Filmes</title>
     <desc lang="pt">Os campeões de bilheteria</desc>
   </programme>
-  <programme start="20261126224500 -0300" stop="20261127000000 -0300" channel="latinasat.br">
+  <programme start="20261203224500 -0300" stop="20261204000000 -0300" channel="latinasat.br">
     <title lang="pt">Clube das Séries</title>
     <desc lang="pt">Os Simpsons/Dois Homens e Meio/2 Broke Girls</desc>
   </programme>
-  <programme start="20261127000000 -0300" stop="20261127000500 -0300" channel="latinasat.br">
+  <programme start="20261204000000 -0300" stop="20261204000500 -0300" channel="latinasat.br">
     <title lang="pt">Boletim Latina Brasil</title>
     <desc lang="pt">As principais notícias do dia</desc>
   </programme>
-  <programme start="20261127000500 -0300" stop="20261127010000 -0300" channel="latinasat.br">
+  <programme start="20261204000500 -0300" stop="20261204010000 -0300" channel="latinasat.br">
     <title lang="pt">South Park</title>
     <desc lang="pt">Humor politicamente incorreto</desc>
   </programme>
-  <programme start="20261127010000 -0300" stop="20261127014000 -0300" channel="latinasat.br">
+  <programme start="20261204010000 -0300" stop="20261204014000 -0300" channel="latinasat.br">
     <title lang="pt">O.C - Um Estranho No Paraíso</title>
   </programme>
-  <programme start="20261127014000 -0300" stop="20261127023000 -0300" channel="latinasat.br">
+  <programme start="20261204014000 -0300" stop="20261204023000 -0300" channel="latinasat.br">
     <title lang="pt">Mr. Bean</title>
   </programme>
-  <programme start="20261127023000 -0300" stop="20261127060000 -0300" channel="latinasat.br">
+  <programme start="20261204023000 -0300" stop="20261204060000 -0300" channel="latinasat.br">
     <title lang="pt">Programação Latinasat FM</title>
     <desc lang="pt">O melhor da rádio na sua TV</desc>
   </programme>
-  <programme start="20261127060000 -0300" stop="20261127120000 -0300" channel="latinasat.br">
+  <programme start="20261204060000 -0300" stop="20261204120000 -0300" channel="latinasat.br">
     <title lang="pt">Latina Kids</title>
     <desc lang="pt">Desenhos clássicos</desc>
   </programme>
-  <programme start="20261127120000 -0300" stop="20261127120500 -0300" channel="latinasat.br">
+  <programme start="20261204120000 -0300" stop="20261204120500 -0300" channel="latinasat.br">
     <title lang="pt">Boletim Latina Brasil</title>
     <desc lang="pt">As principais notícias do dia</desc>
   </programme>
-  <programme start="20261127120500 -0300" stop="20261127152500 -0300" channel="latinasat.br">
+  <programme start="20261204120500 -0300" stop="20261204152500 -0300" channel="latinasat.br">
     <title lang="pt">Séries Premiadas</title>
     <desc lang="pt">Clube do Terror / Três é Demais / Chris / Chaves</desc>
   </programme>
-  <programme start="20261127152500 -0300" stop="20261127171500 -0300" channel="latinasat.br">
+  <programme start="20261204152500 -0300" stop="20261204171500 -0300" channel="latinasat.br">
     <title lang="pt">Cine Fun</title>
     <desc lang="pt">Filmes para a família</desc>
   </programme>
-  <programme start="20261127171500 -0300" stop="20261127180000 -0300" channel="latinasat.br">
+  <programme start="20261204171500 -0300" stop="20261204180000 -0300" channel="latinasat.br">
     <title lang="pt">Pica-Pau</title>
   </programme>
-  <programme start="20261127180000 -0300" stop="20261127180500 -0300" channel="latinasat.br">
+  <programme start="20261204180000 -0300" stop="20261204180500 -0300" channel="latinasat.br">
     <title lang="pt">Boletim Latina Brasil</title>
     <desc lang="pt">As principais notícias do dia</desc>
   </programme>
-  <programme start="20261127180500 -0300" stop="20261127190000 -0300" channel="latinasat.br">
+  <programme start="20261204180500 -0300" stop="20261204190000 -0300" channel="latinasat.br">
     <title lang="pt">Disney Club</title>
   </programme>
-  <programme start="20261127190000 -0300" stop="20261127194500 -0300" channel="latinasat.br">
+  <programme start="20261204190000 -0300" stop="20261204194500 -0300" channel="latinasat.br">
     <title lang="pt">Novela: A Cor da Paixão</title>
     <desc lang="pt">Cap. 56</desc>
   </programme>
-  <programme start="20261127194500 -0300" stop="20261127200000 -0300" channel="latinasat.br">
+  <programme start="20261204194500 -0300" stop="20261204200000 -0300" channel="latinasat.br">
     <title lang="pt">Latina no Ar</title>
     <desc lang="pt">Os vídeos mais curiosos do Instagram</desc>
   </programme>
-  <programme start="20261127200000 -0300" stop="20261127210000 -0300" channel="latinasat.br">
+  <programme start="20261204200000 -0300" stop="20261204210000 -0300" channel="latinasat.br">
     <title lang="pt">Especial</title>
   </programme>
-  <programme start="20261127210000 -0300" stop="20261127224500 -0300" channel="latinasat.br">
+  <programme start="20261204210000 -0300" stop="20261204224500 -0300" channel="latinasat.br">
     <title lang="pt">Festival de Filmes</title>
     <desc lang="pt">Os campeões de bilheteria</desc>
   </programme>
-  <programme start="20261127224500 -0300" stop="20261128000000 -0300" channel="latinasat.br">
+  <programme start="20261204224500 -0300" stop="20261205000000 -0300" channel="latinasat.br">
     <title lang="pt">Clube das Séries</title>
     <desc lang="pt">Os Simpsons/Dois Homens e Meio/2 Broke Girls</desc>
   </programme>
-  <programme start="20261128000000 -0300" stop="20261128000500 -0300" channel="latinasat.br">
+  <programme start="20261205000000 -0300" stop="20261205000500 -0300" channel="latinasat.br">
     <title lang="pt">Boletim Latina Brasil</title>
     <desc lang="pt">As principais notícias do dia</desc>
   </programme>
-  <programme start="20261128000500 -0300" stop="20261128010000 -0300" channel="latinasat.br">
+  <programme start="20261205000500 -0300" stop="20261205010000 -0300" channel="latinasat.br">
     <title lang="pt">South Park</title>
     <desc lang="pt">Humor politicamente incorreto</desc>
   </programme>
-  <programme start="20261128010000 -0300" stop="20261128014000 -0300" channel="latinasat.br">
+  <programme start="20261205010000 -0300" stop="20261205014000 -0300" channel="latinasat.br">
     <title lang="pt">O.C - Um Estranho No Paraíso</title>
   </programme>
-  <programme start="20261128014000 -0300" stop="20261128023000 -0300" channel="latinasat.br">
+  <programme start="20261205014000 -0300" stop="20261205023000 -0300" channel="latinasat.br">
     <title lang="pt">Mr. Bean</title>
   </programme>
-  <programme start="20261128023000 -0300" stop="20261128060000 -0300" channel="latinasat.br">
+  <programme start="20261205023000 -0300" stop="20261205060000 -0300" channel="latinasat.br">
     <title lang="pt">Programação Latinasat FM</title>
     <desc lang="pt">O melhor da rádio na sua TV</desc>
   </programme>
-  <programme start="20261128060000 -0300" stop="20261128070000 -0300" channel="latinasat.br">
+  <programme start="20261205060000 -0300" stop="20261205070000 -0300" channel="latinasat.br">
     <title lang="pt">Budega do Maguila</title>
   </programme>
-  <programme start="20261128070000 -0300" stop="20261128080000 -0300" channel="latinasat.br">
+  <programme start="20261205070000 -0300" stop="20261205080000 -0300" channel="latinasat.br">
     <title lang="pt">Reapresentação</title>
     <desc lang="pt">Reprise de programas</desc>
   </programme>
-  <programme start="20261128080000 -0300" stop="20261128120000 -0300" channel="latinasat.br">
+  <programme start="20261205080000 -0300" stop="20261205120000 -0300" channel="latinasat.br">
     <title lang="pt">Latina Kids</title>
     <desc lang="pt">Desenhos clássicos</desc>
   </programme>
-  <programme start="20261128120000 -0300" stop="20261128120500 -0300" channel="latinasat.br">
+  <programme start="20261205120000 -0300" stop="20261205120500 -0300" channel="latinasat.br">
     <title lang="pt">Boletim Latina Brasil</title>
     <desc lang="pt">As principais notícias do dia</desc>
   </programme>
-  <programme start="20261128120500 -0300" stop="20261128152500 -0300" channel="latinasat.br">
+  <programme start="20261205120500 -0300" stop="20261205152500 -0300" channel="latinasat.br">
     <title lang="pt">Séries Premiadas</title>
     <desc lang="pt">Clube do Terror / Três é Demais / Chris / Chaves</desc>
   </programme>
-  <programme start="20261128152500 -0300" stop="20261128171500 -0300" channel="latinasat.br">
+  <programme start="20261205152500 -0300" stop="20261205171500 -0300" channel="latinasat.br">
     <title lang="pt">Cine Fun</title>
     <desc lang="pt">Filmes para a família</desc>
   </programme>
-  <programme start="20261128171500 -0300" stop="20261128180000 -0300" channel="latinasat.br">
+  <programme start="20261205171500 -0300" stop="20261205180000 -0300" channel="latinasat.br">
     <title lang="pt">Pica-Pau</title>
   </programme>
-  <programme start="20261128180000 -0300" stop="20261128200000 -0300" channel="latinasat.br">
+  <programme start="20261205180000 -0300" stop="20261205200000 -0300" channel="latinasat.br">
     <title lang="pt">Os Simpsons</title>
     <desc lang="pt">Maratona amarela</desc>
   </programme>
-  <programme start="20261128200000 -0300" stop="20261128210000 -0300" channel="latinasat.br">
+  <programme start="20261205200000 -0300" stop="20261205210000 -0300" channel="latinasat.br">
     <title lang="pt">Mundo Jonn</title>
   </programme>
-  <programme start="20261128210000 -0300" stop="20261128220000 -0300" channel="latinasat.br">
+  <programme start="20261205210000 -0300" stop="20261205220000 -0300" channel="latinasat.br">
     <title lang="pt">EgoTime</title>
   </programme>
-  <programme start="20261128220000 -0300" stop="20261129000000 -0300" channel="latinasat.br">
+  <programme start="20261205220000 -0300" stop="20261206000000 -0300" channel="latinasat.br">
     <title lang="pt">Festival de Filmes</title>
     <desc lang="pt">Os campeões de bilheteria</desc>
   </programme>
