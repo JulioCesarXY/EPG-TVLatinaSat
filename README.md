@@ -3,7 +3,7 @@
 </p>
 
 ![Atualizar LatinaSat EPG](https://github.com/JulioCesarXY/EPG-TVLatinaSat/actions/workflows/update_epg.yml/badge.svg)
-<!-- LAST_UPDATE --> 🕒 **Última Atualização:** `14/12/2026 às 17:33 (BRT)`
+<!-- LAST_UPDATE --> 🕒 **Última Atualização:** `15/12/2026 às 21:06 (BRT)`
 
 ---
 Script automatizado em Python para extração da grade de programação completa do canal **TV Latina Sat** diretamente do código-fonte do site oficial e geração de guia de programação no formato padrão **XMLTV (EPG)**.
